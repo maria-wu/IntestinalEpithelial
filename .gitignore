@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Node / React build artifacts
+node_modules/
+my-app-2/build/
+
+# IDE / editors / tooling
+.idea/
+.claude/
+.DS_Store
+*.swp
+*~
+
+# Office / Excel lock files
+~$*
+
+# Large source data (regenerate from upstream pipelines; >100 MB GitHub limit)
+*.h5ad
+Pseudobulk_files/
+
+# Zipped archives / code snapshots (2+ GB; regenerate from the working tree —
+# too large for git and exceed GitHub's 100 MB per-file limit)
+*.zip
+
+# Large enriched coexpression workbooks (regenerate via coexpression_tf.ipynb +
+# add_expression_to_enriched_workbooks.py). Also catches small xlsx like
+# per_cluster_counts_*.xlsx — those are summary tables that regenerate cheaply.
+*.xlsx
+
+# Coexpression intermediate matrices (~900 MB; regenerate via coexpression.ipynb
+# and coexpression_with_null.ipynb). Covers both the top level and the
+# null_perm/ & null_perm_test/ subdirs (corr_*, pairs_*, panalytic_*, pperm_*).
+# Heatmap/cytoscape JSONs in this dir are kept since the React app loads them.
+coexpression_outputs/*.csv
+coexpression_outputs/**/*.csv
+
+# Logs
+*.log
