@@ -1,0 +1,4037 @@
+{
+  "query": "SLC40A1",
+  "gene": {
+    "canonical_symbol": "SLC40A1",
+    "ensembl_id": "ENSG00000138449",
+    "aliases": [
+      "FPN",
+      "FPN1",
+      "HFE4",
+      "IREG1",
+      "MTP1",
+      "SLC11A3"
+    ],
+    "description": "solute carrier family 40 member 1 [Source:HGNC Symbol;Acc:HGNC:10909]"
+  },
+  "tflink_symbols_used": "SLC40A1",
+  "small_scale_TFs": [],
+  "large_scale_TFs": [
+    {
+      "tf_name": "AFF1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "AFF4",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "AGO1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "AHR",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "AR",
+      "source_dbs": [
+        "GTRD;HTRI"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation array;chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ARID1B",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ARID4B",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ASCL2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ATF1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ATF3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ATF7",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ATRX",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "BCL11A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "BCL11B",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "BCL3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "BHLHE40",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "BRD2",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "BRD3",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "BRD4",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "BRD9",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CAVIN1",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CBFA2T2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CBFA2T3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CBX2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CBX3",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CCNT2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CDK12",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CDK7",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CDK8",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CDK9",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CDKN1B",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CDX2",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CEBPA",
+      "source_dbs": [
+        "GTRD;ORegAnno;PAZAR"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay;inferred by curator"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CEBPB",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CEBPD",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CHAMP1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CHD1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CHD2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CHD4",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CHD7",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CHD8",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CNOT3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CREB1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CREBBP",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CREM",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CTBP2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CTCF",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CTCFL",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CXXC1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "CXXC4",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "DMAP1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "DPF2",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "DRAP1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "E2F1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "E2F4",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "E2F6",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "E2F8",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "EGR1",
+      "source_dbs": [
+        "ORegAnno;PAZAR"
+      ],
+      "methods": [
+        "inferred by curator"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "EGR2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "EGR3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "EHMT2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ELF1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ELF3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ELL2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "EMSY",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "EP300",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ERG",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ESR1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ESRRA",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ETS1",
+      "source_dbs": [
+        "GTRD;HTRI;ORegAnno;PAZAR"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay;inferred by curator"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ETV2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ETV5",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "EZH2",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FANCD2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FGFR1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FIP1L1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FLI1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FOS",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FOXA1",
+      "source_dbs": [
+        "GTRD;ORegAnno;PAZAR;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay;inferred by curator"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FOXA2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FOXK2",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FOXM1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FOXN3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FOXO1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FOXO3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "FUS",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GABPA",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GATA1",
+      "source_dbs": [
+        "GTRD;HTRI;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GATA2",
+      "source_dbs": [
+        "GTRD;HTRI;ORegAnno;PAZAR;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay;inferred by curator"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GATA3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GATA4",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GATA6",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GATAD1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GATAD2A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GATAD2B",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GLIS1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GLIS2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GMEB2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GRHL2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GRHL3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GTF2B",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GTF2F1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GTF3C5",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "H2AZ1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HDAC1",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HDAC2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HDAC3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HDAC6",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HDGF",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HDGFL3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HEXIM1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HEY1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HIF1A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HIF3A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HIRA",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HMBOX1",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HMGN3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HNF1B",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HNF4A",
+      "source_dbs": [
+        "GTRD;ORegAnno;PAZAR;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay;inferred by curator"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HNF4G",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HNRNPL",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HNRNPLL",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HOMEZ",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "HOXA6",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "IKZF1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "IKZF3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ILF3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "INO80",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "INSR",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "INTS11",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "IRF1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "IRF2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "IRF4",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ISL1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "JARID2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "JMJD6",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "JUN",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "JUND",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KAT7",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KCNH2",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KDM1A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KDM2B",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KDM4A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KDM5B",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KDM6A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KLF1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KLF11",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KLF16",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KLF4",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KLF5",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "KMT2A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "L3MBTL2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "LARP7",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "LEF1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "LMNA",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "LMO1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "LYL1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MAF",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MAPK14",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MAX",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MAZ",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MBD2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MBD4",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MBL2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ME3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MECOM",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MEN1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MIER1",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MIXL1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MLLT1",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MLLT3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MTA2",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MTA3",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MXD3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MXD4",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MXI1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MYB",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MYC",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MYCN",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MYNN",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "MYOD1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NANOG",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NBN",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NCAPH2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NCOA1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NCOA2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NCOA3",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NCOR1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NELFA",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NELFE",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NEUROD1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NFE2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NFKB1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NFRKB",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NKX2-5",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NME2",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NONO",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NOTCH3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NR1I2",
+      "source_dbs": [
+        "HTRI"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay;inferred by curator"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NR2C2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NR2F1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NR2F2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NR2F6",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NR3C1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NRF1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "NUP98",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "OCA2",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ONECUT2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ORC2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "OTX2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "PBX3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "PCGF2",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "PDX1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "PGR",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "PHF5A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "PHF8",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "PML",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "POU5F1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "PPARG",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "PRDM10",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "PRDM14",
+      "source_dbs": [
+        "GTRD;HTRI;ORegAnno;PAZAR"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay;inferred by curator"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "PTBP1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RAD21",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RAG2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RARA",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RB1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RBBP5",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RBFOX2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RBM14",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RBPJ",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RCOR1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RCOR2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RELA",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "REST",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RNF2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RUNX1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RUNX1T1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RXRA",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "RXRB",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SAFB",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SALL3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SAP30",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SETDB1",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SIN3A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SIX2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SMAD1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SMAD2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SMAD3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SMAD4",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SMAD5",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SMARCA2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SMARCA4",
+      "source_dbs": [
+        "GTRD;ORegAnno;PAZAR;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay;inferred by curator"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SMARCC1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SMARCE1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SMC1A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SMC3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SNAI2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SOX13",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SOX2",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SOX6",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SP1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SP2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SP5",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SPI1",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "STAT1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "STAT3",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "STAT5A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "STAT5B",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SUMO2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SUPT5H",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "SUZ12",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TAF1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TAF15",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TAL1",
+      "source_dbs": [
+        "GTRD;ORegAnno;PAZAR;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay;inferred by curator"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TARDBP",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TBL1XR1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TBP",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TBX21",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TBX5",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TBXT",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TCF12",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TCF4",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TCF7L1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TCF7L2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TEAD4",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TFAP2A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TFAP2C",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TFAP4",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "THAP11",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TP53",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TP53BP1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TP63",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TRIM24",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TRIM28",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "TRPS1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "UBTF",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "USF1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "USF2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "USP7",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "VEZF1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "XBP1",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "YBX1",
+      "source_dbs": [
+        "HTRI"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "YY1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZBTB14",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZBTB2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZBTB20",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZBTB26",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZBTB48",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZBTB7A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZBTB8A",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZEB1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZEB2",
+      "source_dbs": [
+        "ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZFP1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZFX",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZGPAT",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZHX2",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZMIZ1",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF143",
+      "source_dbs": [
+        "GTRD;ReMap"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF18",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF224",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF264",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF282",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF335",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF410",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF449",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF467",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF528",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF639",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF644",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF740",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZNF76",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZSCAN22",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZSCAN29",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "ZSCAN9",
+      "source_dbs": [
+        "GTRD"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    }
+  ],
+  "small_scale_TF_names": [],
+  "large_scale_TF_names": [
+    "AFF1",
+    "AFF4",
+    "AGO1",
+    "AHR",
+    "AR",
+    "ARID1B",
+    "ARID4B",
+    "ASCL2",
+    "ATF1",
+    "ATF3",
+    "ATF7",
+    "ATRX",
+    "BCL11A",
+    "BCL11B",
+    "BCL3",
+    "BHLHE40",
+    "BRD2",
+    "BRD3",
+    "BRD4",
+    "BRD9",
+    "CAVIN1",
+    "CBFA2T2",
+    "CBFA2T3",
+    "CBX2",
+    "CBX3",
+    "CCNT2",
+    "CDK12",
+    "CDK7",
+    "CDK8",
+    "CDK9",
+    "CDKN1B",
+    "CDX2",
+    "CEBPA",
+    "CEBPB",
+    "CEBPD",
+    "CHAMP1",
+    "CHD1",
+    "CHD2",
+    "CHD4",
+    "CHD7",
+    "CHD8",
+    "CNOT3",
+    "CREB1",
+    "CREBBP",
+    "CREM",
+    "CTBP2",
+    "CTCF",
+    "CTCFL",
+    "CXXC1",
+    "CXXC4",
+    "DMAP1",
+    "DPF2",
+    "DRAP1",
+    "E2F1",
+    "E2F4",
+    "E2F6",
+    "E2F8",
+    "EGR1",
+    "EGR2",
+    "EGR3",
+    "EHMT2",
+    "ELF1",
+    "ELF3",
+    "ELL2",
+    "EMSY",
+    "EP300",
+    "ERG",
+    "ESR1",
+    "ESRRA",
+    "ETS1",
+    "ETV2",
+    "ETV5",
+    "EZH2",
+    "FANCD2",
+    "FGFR1",
+    "FIP1L1",
+    "FLI1",
+    "FOS",
+    "FOXA1",
+    "FOXA2",
+    "FOXK2",
+    "FOXM1",
+    "FOXN3",
+    "FOXO1",
+    "FOXO3",
+    "FUS",
+    "GABPA",
+    "GATA1",
+    "GATA2",
+    "GATA3",
+    "GATA4",
+    "GATA6",
+    "GATAD1",
+    "GATAD2A",
+    "GATAD2B",
+    "GLIS1",
+    "GLIS2",
+    "GMEB2",
+    "GRHL2",
+    "GRHL3",
+    "GTF2B",
+    "GTF2F1",
+    "GTF3C5",
+    "H2AZ1",
+    "HDAC1",
+    "HDAC2",
+    "HDAC3",
+    "HDAC6",
+    "HDGF",
+    "HDGFL3",
+    "HEXIM1",
+    "HEY1",
+    "HIF1A",
+    "HIF3A",
+    "HIRA",
+    "HMBOX1",
+    "HMGN3",
+    "HNF1B",
+    "HNF4A",
+    "HNF4G",
+    "HNRNPL",
+    "HNRNPLL",
+    "HOMEZ",
+    "HOXA6",
+    "IKZF1",
+    "IKZF3",
+    "ILF3",
+    "INO80",
+    "INSR",
+    "INTS11",
+    "IRF1",
+    "IRF2",
+    "IRF4",
+    "ISL1",
+    "JARID2",
+    "JMJD6",
+    "JUN",
+    "JUND",
+    "KAT7",
+    "KCNH2",
+    "KDM1A",
+    "KDM2B",
+    "KDM4A",
+    "KDM5B",
+    "KDM6A",
+    "KLF1",
+    "KLF11",
+    "KLF16",
+    "KLF4",
+    "KLF5",
+    "KMT2A",
+    "L3MBTL2",
+    "LARP7",
+    "LEF1",
+    "LMNA",
+    "LMO1",
+    "LYL1",
+    "MAF",
+    "MAPK14",
+    "MAX",
+    "MAZ",
+    "MBD2",
+    "MBD4",
+    "MBL2",
+    "ME3",
+    "MECOM",
+    "MEN1",
+    "MIER1",
+    "MIXL1",
+    "MLLT1",
+    "MLLT3",
+    "MTA2",
+    "MTA3",
+    "MXD3",
+    "MXD4",
+    "MXI1",
+    "MYB",
+    "MYC",
+    "MYCN",
+    "MYNN",
+    "MYOD1",
+    "NANOG",
+    "NBN",
+    "NCAPH2",
+    "NCOA1",
+    "NCOA2",
+    "NCOA3",
+    "NCOR1",
+    "NELFA",
+    "NELFE",
+    "NEUROD1",
+    "NFE2",
+    "NFKB1",
+    "NFRKB",
+    "NKX2-5",
+    "NME2",
+    "NONO",
+    "NOTCH3",
+    "NR1I2",
+    "NR2C2",
+    "NR2F1",
+    "NR2F2",
+    "NR2F6",
+    "NR3C1",
+    "NRF1",
+    "NUP98",
+    "OCA2",
+    "ONECUT2",
+    "ORC2",
+    "OTX2",
+    "PBX3",
+    "PCGF2",
+    "PDX1",
+    "PGR",
+    "PHF5A",
+    "PHF8",
+    "PML",
+    "POU5F1",
+    "PPARG",
+    "PRDM10",
+    "PRDM14",
+    "PTBP1",
+    "RAD21",
+    "RAG2",
+    "RARA",
+    "RB1",
+    "RBBP5",
+    "RBFOX2",
+    "RBM14",
+    "RBPJ",
+    "RCOR1",
+    "RCOR2",
+    "RELA",
+    "REST",
+    "RNF2",
+    "RUNX1",
+    "RUNX1T1",
+    "RXRA",
+    "RXRB",
+    "SAFB",
+    "SALL3",
+    "SAP30",
+    "SETDB1",
+    "SIN3A",
+    "SIX2",
+    "SMAD1",
+    "SMAD2",
+    "SMAD3",
+    "SMAD4",
+    "SMAD5",
+    "SMARCA2",
+    "SMARCA4",
+    "SMARCC1",
+    "SMARCE1",
+    "SMC1A",
+    "SMC3",
+    "SNAI2",
+    "SOX13",
+    "SOX2",
+    "SOX6",
+    "SP1",
+    "SP2",
+    "SP5",
+    "SPI1",
+    "STAT1",
+    "STAT3",
+    "STAT5A",
+    "STAT5B",
+    "SUMO2",
+    "SUPT5H",
+    "SUZ12",
+    "TAF1",
+    "TAF15",
+    "TAL1",
+    "TARDBP",
+    "TBL1XR1",
+    "TBP",
+    "TBX21",
+    "TBX5",
+    "TBXT",
+    "TCF12",
+    "TCF4",
+    "TCF7L1",
+    "TCF7L2",
+    "TEAD4",
+    "TFAP2A",
+    "TFAP2C",
+    "TFAP4",
+    "THAP11",
+    "TP53",
+    "TP53BP1",
+    "TP63",
+    "TRIM24",
+    "TRIM28",
+    "TRPS1",
+    "UBTF",
+    "USF1",
+    "USF2",
+    "USP7",
+    "VEZF1",
+    "XBP1",
+    "YBX1",
+    "YY1",
+    "ZBTB14",
+    "ZBTB2",
+    "ZBTB20",
+    "ZBTB26",
+    "ZBTB48",
+    "ZBTB7A",
+    "ZBTB8A",
+    "ZEB1",
+    "ZEB2",
+    "ZFP1",
+    "ZFX",
+    "ZGPAT",
+    "ZHX2",
+    "ZMIZ1",
+    "ZNF143",
+    "ZNF18",
+    "ZNF224",
+    "ZNF264",
+    "ZNF282",
+    "ZNF335",
+    "ZNF410",
+    "ZNF449",
+    "ZNF467",
+    "ZNF528",
+    "ZNF639",
+    "ZNF644",
+    "ZNF740",
+    "ZNF76",
+    "ZSCAN22",
+    "ZSCAN29",
+    "ZSCAN9"
+  ],
+  "overlap": [],
+  "metadata": {
+    "source": "TFLink v1.0 (aggregates: JASPAR, GTRD, ReMap, TRRUST, DoRothEA, ORegAnno, HTRIdb, TRED, REDfly, Yeastract)",
+    "n_raw_rows": 334,
+    "tflink_file": "C:\\Users\\maria\\Downloads\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv"
+  }
+}

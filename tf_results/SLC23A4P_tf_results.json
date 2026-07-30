@@ -1,0 +1,22 @@
+{
+  "query": "SLC23A4P",
+  "gene": {
+    "canonical_symbol": "SLC23A4P",
+    "ensembl_id": "ENSG00000276067",
+    "aliases": [
+      "SLC23A4"
+    ],
+    "description": "solute carrier family 23 member 4, pseudogene [Source:HGNC Symbol;Acc:HGNC:20602]"
+  },
+  "tflink_symbols_used": "SLC23A4P",
+  "small_scale_TFs": [],
+  "large_scale_TFs": [],
+  "small_scale_TF_names": [],
+  "large_scale_TF_names": [],
+  "overlap": [],
+  "metadata": {
+    "source": "TFLink v1.0 (aggregates: JASPAR, GTRD, ReMap, TRRUST, DoRothEA, ORegAnno, HTRIdb, TRED, REDfly, Yeastract)",
+    "n_raw_rows": 0,
+    "tflink_file": "C:\\Users\\maria\\Downloads\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv"
+  }
+}

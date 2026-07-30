@@ -1,0 +1,55 @@
+{
+  "query": "SLC37A4",
+  "gene": {
+    "canonical_symbol": "SLC37A4",
+    "ensembl_id": "ENSG00000137700",
+    "aliases": [
+      "G6PT",
+      "G6PT1",
+      "G6PT2",
+      "G6PT3",
+      "GSD1B",
+      "GSD1C",
+      "GSD1D",
+      "SPX4"
+    ],
+    "description": "solute carrier family 37 member 4 [Source:HGNC Symbol;Acc:HGNC:4061]"
+  },
+  "tflink_symbols_used": "SLC37A4",
+  "small_scale_TFs": [],
+  "large_scale_TFs": [
+    {
+      "tf_name": "GATA1",
+      "source_dbs": [
+        "HTRI"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    },
+    {
+      "tf_name": "GATA2",
+      "source_dbs": [
+        "HTRI"
+      ],
+      "methods": [
+        "chromatin immunoprecipitation assay"
+      ],
+      "pubmed_ids": [],
+      "n_interactions": 1
+    }
+  ],
+  "small_scale_TF_names": [],
+  "large_scale_TF_names": [
+    "GATA1",
+    "GATA2"
+  ],
+  "overlap": [],
+  "metadata": {
+    "source": "TFLink v1.0 (aggregates: JASPAR, GTRD, ReMap, TRRUST, DoRothEA, ORegAnno, HTRIdb, TRED, REDfly, Yeastract)",
+    "n_raw_rows": 2,
+    "tflink_file": "C:\\Users\\maria\\Downloads\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv"
+  }
+}

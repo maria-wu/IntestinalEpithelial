@@ -1,0 +1,24 @@
+{
+  "query": "SLC22A20P",
+  "gene": {
+    "canonical_symbol": "SLC22A20P",
+    "ensembl_id": "ENSG00000197847",
+    "aliases": [
+      "FLJ16331",
+      "OAT6",
+      "SLC22A20"
+    ],
+    "description": "solute carrier family 22 member 20, pseudogene [Source:HGNC Symbol;Acc:HGNC:29867]"
+  },
+  "tflink_symbols_used": "SLC22A20P",
+  "small_scale_TFs": [],
+  "large_scale_TFs": [],
+  "small_scale_TF_names": [],
+  "large_scale_TF_names": [],
+  "overlap": [],
+  "metadata": {
+    "source": "TFLink v1.0 (aggregates: JASPAR, GTRD, ReMap, TRRUST, DoRothEA, ORegAnno, HTRIdb, TRED, REDfly, Yeastract)",
+    "n_raw_rows": 0,
+    "tflink_file": "C:\\Users\\maria\\Downloads\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "query": "GAPDH",
+  "gene": {
+    "canonical_symbol": "GAPDH",
+    "ensembl_id": "ENSG00000111640",
+    "uniprot_id": "P04406",
+    "aliases": [
+      "GAPD"
+    ],
+    "description": "glyceraldehyde-3-phosphate dehydrogenase [Source:HGNC Symbol;Acc:HGNC:4141]",
+    "chromosome": "12",
+    "biotype": "protein_coding"
+  },
+  "small_scale_TFs": [],
+  "large_scale_TFs": [],
+  "small_scale_TF_names": [],
+  "large_scale_TF_names": [],
+  "overlap": [],
+  "metadata": {
+    "source": "TFLink (aggregates: JASPAR, GTRD, ReMap, TRRUST, DoRothEA, ORegAnno, HTRIdb, TRED, REDfly, Yeastract)",
+    "tflink_url": "https://tflink.net/protein/p04406/",
+    "n_raw_interactions": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "query": "SLC7A15P",
+  "gene": {
+    "canonical_symbol": "SLC7A15P",
+    "ensembl_id": "ENSG00000232800",
+    "aliases": [],
+    "description": "solute carrier family 7 member 15, pseudogene [Source:HGNC Symbol;Acc:HGNC:32724]"
+  },
+  "tflink_symbols_used": "SLC7A15P",
+  "small_scale_TFs": [],
+  "large_scale_TFs": [],
+  "small_scale_TF_names": [],
+  "large_scale_TF_names": [],
+  "overlap": [],
+  "metadata": {
+    "source": "TFLink v1.0 (aggregates: JASPAR, GTRD, ReMap, TRRUST, DoRothEA, ORegAnno, HTRIdb, TRED, REDfly, Yeastract)",
+    "n_raw_rows": 0,
+    "tflink_file": "C:\\Users\\maria\\Downloads\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "query": "SLC6A21P",
+  "gene": {
+    "canonical_symbol": "SLC6A21P",
+    "ensembl_id": "ENSG00000269009",
+    "aliases": [
+      "SLC6A21"
+    ],
+    "description": "solute carrier family 6 member 21, pseudogene [Source:HGNC Symbol;Acc:HGNC:31400]"
+  },
+  "tflink_symbols_used": "SLC6A21P",
+  "small_scale_TFs": [],
+  "large_scale_TFs": [],
+  "small_scale_TF_names": [],
+  "large_scale_TF_names": [],
+  "overlap": [],
+  "metadata": {
+    "source": "TFLink v1.0 (aggregates: JASPAR, GTRD, ReMap, TRRUST, DoRothEA, ORegAnno, HTRIdb, TRED, REDfly, Yeastract)",
+    "n_raw_rows": 0,
+    "tflink_file": "C:\\Users\\maria\\Downloads\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv"
+  }
+}

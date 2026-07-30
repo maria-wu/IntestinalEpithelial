@@ -1,0 +1,23 @@
+{
+  "query": "SLC6A10P",
+  "gene": {
+    "canonical_symbol": "SLC6A10P",
+    "ensembl_id": "ENSG00000214617",
+    "aliases": [
+      "CT-2",
+      "SLC6A10"
+    ],
+    "description": "solute carrier family 6 member 10, pseudogene [Source:HGNC Symbol;Acc:HGNC:11043]"
+  },
+  "tflink_symbols_used": "SLC6A10P",
+  "small_scale_TFs": [],
+  "large_scale_TFs": [],
+  "small_scale_TF_names": [],
+  "large_scale_TF_names": [],
+  "overlap": [],
+  "metadata": {
+    "source": "TFLink v1.0 (aggregates: JASPAR, GTRD, ReMap, TRRUST, DoRothEA, ORegAnno, HTRIdb, TRED, REDfly, Yeastract)",
+    "n_raw_rows": 0,
+    "tflink_file": "C:\\Users\\maria\\Downloads\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv\\TFLink_Homo_sapiens_interactions_All_simpleFormat_v1.0.tsv"
+  }
+}
